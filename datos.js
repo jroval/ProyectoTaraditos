@@ -10,12 +10,12 @@ window.DATOS = {
   jugadores: [
     // tarjetas: de Copa Fácil (17/11/2026) · partidos jugados: se calculan con los ausentes de cada partido
     { dorsal: 1,  nombre: "Luis Leita",                apodo: "",       alias: ["Leita", "Luis"],         pos: "POR", amarillas: 0, rojas: 0 },
-    { dorsal: 33, nombre: "Alejandro Melero",          apodo: "",       alias: ["Melero", "Alejandro"],   pos: "DEF", amarillas: 0, rojas: 0 },
-    { dorsal: 41, nombre: "Jaime Fernández",           apodo: "Pollo",  alias: ["Pollo", "Fernandez", "Fernández"],pos: "DEF", amarillas: 0, rojas: 0 },
+    { dorsal: 33, nombre: "Alejandro Melero",          apodo: "",       alias: ["Melero", "Alejandro"],   pos: "DEF", amarillas: 1, rojas: 0 },
+    { dorsal: 41, nombre: "Jaime Fernández",           apodo: "Pollo",  alias: ["Pollo", "Fernandez", "Fernández"],pos: "DEF", amarillas: 1, rojas: 0 },
     { dorsal: 49, nombre: "Jaime Miranda",             apodo: "",       alias: ["Miranda"],               pos: "DEF", amarillas: 0, rojas: 0 },
     { dorsal: 14, nombre: "Diego Camba",               apodo: "Coco",   alias: ["Coco", "Diego", "Camba"],pos: "MED", amarillas: 0, rojas: 0 },
-    { dorsal: 8,  nombre: "Anxo Fernández",            apodo: "",       alias: ["Anxo"],                  pos: "MED", amarillas: 1, rojas: 0 },
-    { dorsal: 29, nombre: "Asis Cobos",                apodo: "",       alias: ["Asis", "Asís", "Cobos"], pos: "MED", amarillas: 0, rojas: 0 },
+    { dorsal: 8,  nombre: "Anxo Fernández",            apodo: "",       alias: ["Anxo"],                  pos: "MED", amarillas: 1, rojas: 1 },
+    { dorsal: 29, nombre: "Asis Cobos",                apodo: "",       alias: ["Asis", "Asís", "Cobos"], pos: "MED", amarillas: 1, rojas: 0 },
     { dorsal: 2,  nombre: "Juan Carlos Santos",        apodo: "JC",     alias: ["JC", "Santos"],          pos: "MED", amarillas: 0, rojas: 0 },
     { dorsal: 9,  nombre: "César Sáenz de Santamaría", apodo: "",       alias: ["César", "Cesar"],        pos: "DEF", amarillas: 0, rojas: 0 },
     { dorsal: 7,  nombre: "Raúl Leita",                apodo: "",       alias: ["Raúl", "Raul"],          pos: "DEL", amarillas: 0, rojas: 0 },
