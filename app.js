@@ -156,8 +156,8 @@ if ($("lista-partidos")) $("lista-partidos").innerHTML = [...D.partidos]
         <span class="marcador">${jugado ? p.gl + " – " + p.gv : "vs"}</span>
         ${eq(p.visitante)}
         <div class="info">Jornada ${i + 1} · ${fecha} · ${p.hora} · ${esc(p.campo)}</div>
-        ${p.goles ? `<ul class="goles-partido">${p.goles.map(([g, a]) =>
-          `<li>${BALON}<b>${esc(g)}</b>${a ? ` <span>(${esc(a)})</span>` : ""}</li>`).join("")}</ul>` : ""}
+        ${p.goles ? `<ul class="goles-partido">${p.goles.map(([g, a, nota]) =>
+          `<li>${BALON}<b>${esc(g)}</b>${a ? ` <span>(${esc(a)})</span>` : ""}${nota ? ` <span>(${esc(nota)})</span>` : ""}</li>`).join("")}</ul>` : ""}
         ${jugado ? `<div class="valoraciones">${VALORACIONES.map(([k, t]) =>
           `<div><span>${t}</span><b>${esc(p.valoraciones?.[k] || "–")}</b></div>`).join("")}</div>` : ""}
       </div>`;

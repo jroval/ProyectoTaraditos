@@ -25,7 +25,7 @@ window.DATOS = {
 
   // Lo que apuntamos nosotros de cada partido (el calendario y los resultados vienen solos de Copa Fácil, en liga.js)
   // Clave: "Local - Visitante", tal como sale en la web
-  // goles: [goleador, asistente] (asistente puede ir vacío) · ausentes: quién no jugó (apodo o alias)
+  // goles: [goleador, asistente, nota] (asistente puede ir vacío; nota opcional, p. ej. "P" de penalti) · ausentes: quién no jugó (apodo o alias)
   // valoraciones: crack (+3 al MVP), dandy (+2), vayaDia y duro (no suman); vacío = aún sin votar
   partidos: {
     "Proyecto Taraditos - RCF Valde": {
@@ -49,7 +49,7 @@ window.DATOS = {
       valoraciones: { crack: "Leita", dandy: "Pollo", vayaDia: "César", duro: "Anxo" },
       ausentes: ["Robles", "JC"],
       goles: [
-        ["Raúl", ""], ["Pollo", "Anxo"], ["Veneno", "Anxo"], ["Leita", ""],
+        ["Raúl", "", "P"], ["Pollo", "Anxo"], ["Veneno", "Anxo"], ["Leita", ""],
         ["Asis", "Melero"], ["César", "Melero"], ["Anxo", ""], ["Asis", ""]
       ]
     }
