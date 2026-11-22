@@ -46,9 +46,12 @@ window.DATOS = {
       ]
     },
     "Proyecto Taraditos - Los Chalaquitos": {
-      valoraciones: { crack: "", dandy: "", vayaDia: "", duro: "" },
+      valoraciones: { crack: "Leita", dandy: "Pollo", vayaDia: "César", duro: "Anxo" },
       ausentes: ["Robles", "JC"],
-      goles: []
+      goles: [
+        ["Raúl", ""], ["Pollo", "Anxo"], ["Veneno", "Anxo"], ["Leita", ""],
+        ["Asis", "Melero"], ["César", "Melero"], ["Anxo", ""], ["Asis", ""]
+      ]
     }
   }
 };
