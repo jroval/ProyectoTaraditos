@@ -44,6 +44,11 @@ window.DATOS = {
         ["Asis", "JC"], ["Asis", "JC"], ["JC", "Asis"], ["JC", "Asis"],
         ["Veneno", "Leita"], ["Coco", "JC"], ["Miranda", "Veneno"]
       ]
+    },
+    "Proyecto Taraditos - Los Chalaquitos": {
+      valoraciones: { crack: "", dandy: "", vayaDia: "", duro: "" },
+      ausentes: ["Robles", "JC"],
+      goles: []
     }
   }
 };
