@@ -20,7 +20,7 @@ window.DATOS = {
     { dorsal: 9,  nombre: "César Sáenz de Santamaría", apodo: "",       alias: ["César", "Cesar"],        pos: "DEF", amarillas: 0, rojas: 0 },
     { dorsal: 7,  nombre: "Raúl Leita",                apodo: "",       alias: ["Raúl", "Raul"],          pos: "DEL", amarillas: 0, rojas: 0 },
     { dorsal: 10, nombre: "Daniel Boal",               apodo: "Veneno", alias: ["Veneno", "Boal"],        pos: "DEL", amarillas: 0, rojas: 0 },
-    { dorsal: 36, nombre: "Jaime Robles",              apodo: "",       alias: ["Robles"],                pos: "DEL", amarillas: 0, rojas: 0 }
+    { dorsal: 36, nombre: "Jaime Robles",              apodo: "J. Robles",alias: ["Robles", "J. Robles"],                pos: "DEL", amarillas: 0, rojas: 0 }
   ],
 
   // Lo que apuntamos nosotros de cada partido (el calendario y los resultados vienen solos de Copa Fácil, en liga.js)
