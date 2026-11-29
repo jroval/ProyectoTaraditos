@@ -5,6 +5,14 @@ const L = window.LIGA;
 D.clasificacion = L.clasificacion;
 D.actualizado = L.actualizado;
 D.partidos = L.partidos.map((p) => ({ ...p, ...(D.partidos[p.local + " - " + p.visitante] || {}) }));
+// Si corregimos un marcador en datos.js (gl/gv), ajusta también los goles de la clasificación
+D.partidos.forEach((p, i) => {
+  const o = L.partidos[i], dl = p.gl - o.gl, dv = p.gv - o.gv;
+  for (const fila of D.clasificacion) {
+    if (fila[0] === p.local) { fila[5] += dl || 0; fila[6] += dv || 0; }
+    if (fila[0] === p.visitante) { fila[5] += dv || 0; fila[6] += dl || 0; }
+  }
+});
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const n = (v) => (v == null ? "–" : v);

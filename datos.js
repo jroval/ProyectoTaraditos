@@ -26,6 +26,7 @@ window.DATOS = {
   // Lo que apuntamos nosotros de cada partido (el calendario y los resultados vienen solos de Copa Fácil, en liga.js)
   // Clave: "Local - Visitante", tal como sale en la web
   // goles: [goleador, asistente, nota] (asistente puede ir vacío; nota opcional, p. ej. "P" de penalti) · ausentes: quién no jugó (apodo o alias)
+  // gl/gv: solo para corregir un marcador mal puesto en Copa Fácil
   // valoraciones: crack (+3 al MVP), dandy (+2), vayaDia y duro (no suman); vacío = aún sin votar
   partidos: {
     "Proyecto Taraditos - RCF Valde": {
@@ -54,6 +55,7 @@ window.DATOS = {
       ]
     },
     "Proyecto Taraditos - Dayser 2.0": {
+      gl: 12, // Copa Fácil pone 11: le falta un gol a Miranda
       valoraciones: { crack: "Miranda", dandy: "Pollo", vayaDia: "JC", duro: "Veneno" },
       ausentes: ["Robles", "Coco", "Raúl", "Anxo", "Melero"],
       goles: [
