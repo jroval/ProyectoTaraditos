@@ -52,6 +52,15 @@ window.DATOS = {
         ["Raúl", "", "P"], ["Pollo", "Anxo"], ["Veneno", "Anxo"], ["Leita", ""],
         ["Asis", "Melero"], ["César", "Melero"], ["Anxo", ""], ["Asis", ""]
       ]
+    },
+    "Proyecto Taraditos - Dayser 2.0": {
+      valoraciones: { crack: "Miranda", dandy: "Pollo", vayaDia: "JC", duro: "Veneno" },
+      ausentes: ["Robles", "Coco", "Raúl", "Anxo", "Melero"],
+      goles: [
+        ["JC", "", "P"], ["Pollo", "Asis"], ["Pollo", "Veneno"], ["Veneno", "Asis"],
+        ["Veneno", "Asis"], ["Veneno", "César"], ["Asis", ""], ["Asis", "César"],
+        ["César", "Miranda"], ["Miranda", "JC"], ["Miranda", "César"], ["Miranda", "Veneno"]
+      ]
     }
   }
 };
