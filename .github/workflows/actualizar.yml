@@ -2,8 +2,10 @@ name: Actualizar desde Copa Fácil
 
 on:
   schedule:
-    # Lunes a las 16:00 y 19:00 UTC (17:00 y 20:00 en España en invierno, 18:00 y 21:00 en verano)
-    - cron: "0 16,19 * * 1"
+    # Domingo a las 15:00 en España: 14:00 UTC en invierno, 13:00 UTC en verano (lanza las dos)
+    - cron: "0 13,14 * * 0"
+    # Lunes 17:00/18:00 en España, por si la liga sube los resultados tarde
+    - cron: "0 16 * * 1"
   workflow_dispatch: # botón "Run workflow" para lanzarlo a mano
 
 permissions:
