@@ -67,7 +67,10 @@ window.DATOS = {
     "Real TGT Birras - Proyecto Taraditos": {
       valoraciones: { crack: "", dandy: "", vayaDia: "", duro: "" },
       ausentes: ["Anxo", "Pollo", "JC"],
-      goles: []
+      goles: [
+        ["Melero", "Veneno"], ["J. Robles", "Raúl"], ["Veneno", "Leita"],
+        ["Asis", "Raúl"], ["Asis", "César"], ["Asis", "Veneno"]
+      ]
     }
   }
 };
